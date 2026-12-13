@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DS-HLRNet, Sensors 2026. Fengyi Li: co-first author, listed second.">
+  <meta name="theme-color" content="#ffffff">
+  <title>DS-HLRNet | Fengyi Li</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="site-name" href="../index.html">Fengyi Li</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html#about">About</a><a href="../index.html#research">Publications</a><a href="../index.html#projects">Projects</a><a class="language-switch" href="dshlrnet.zh.html" lang="en" aria-label="Switch to Chinese">Chinese</a></nav></div></header>
+  <main id="main" class="container project-main">
+    <a class="back-link" href="../index.html#research">← Back to homepage</a>
+    <header class="project-header">
+      <h1>DS-HLRNet: Dual-Stream High- and Low-Resolution Feature Extraction Networks for Water Body Detection in SAR Imagery</h1>
+      <div class="project-meta"><p>Feng Xue, <strong>Fengyi Li</strong>, and Pei Peng</p><p><em>Sensors</em>, 26(24): 7790, 2026.</p><p><strong>Co-first author (listed second).</strong></p><p class="paper-links"><a href="https://www.mdpi.com/1424-8220/26/24/7790" target="_blank" rel="noopener noreferrer">[Paper]</a></p></div>
+    </header>
+    <section id="overview"><h2>Overview</h2><p>DS-HLRNet addresses water body extraction from SAR imagery under complex background interference, speckle noise, and elongated river morphologies. It adopts a hybrid dual-stream encoder combining a ResNet50 low-resolution semantic branch with an HRNet-inspired high-resolution spatial detail branch, followed by cross-resolution fusion and directional spatial refinement.</p></section>
+    <section id="method"><h2>Method</h2><ul><li><strong>High-resolution feature fusion module (HFFM):</strong> adaptively weights multi-scale branches of the high-resolution stream at every pixel to balance fine textures and broader context.</li><li><strong>Mutual cross-attention feature fusion module (MCAFFM):</strong> performs symmetric bidirectional multi-head cross-attention so global semantic cues guide spatial detail recovery while high-resolution structure refines coarse semantics.</li><li><strong>Multi-directional spatial refinement module (MSRM):</strong> applies directional strip and dilated convolutions along horizontal, vertical, and diagonal orientations in the decoder to strengthen boundary localization and river continuity.</li></ul><figure class="paper-figure"><a href="../assets/dshlrnet-architecture.jpg" target="_blank" rel="noopener"><img src="../assets/dshlrnet-architecture.jpg" alt="Overall framework of DS-HLRNet showing the dual-stream encoders, HFFM, MCAFFM, and MSRM" width="1600" height="621"></a><figcaption>Figure 1 from the paper. Overall framework of DS-HLRNet, integrating the dual-stream high- and low-resolution encoders with HFFM, MCAFFM, and MSRM. Click the figure to view it at full resolution.</figcaption></figure></section>
+    <section id="contribution"><h2>My Contribution</h2><p>I am a <strong>co-first author</strong> (listed second) of the paper. My contributions cover <strong>conceptualization, methodology design, software implementation, data curation, experimental validation and formal analysis, visualization, and original draft writing</strong>.</p></section>
+    <section id="results"><h2>Qualitative Results</h2><p>Evaluations across L-band ALOS PALSAR (93.61% mIoU, 94.23% F1) and C-band Sen1-SAR (84.64% mIoU, 90.91% F1) demonstrate accurate water extraction on narrow tributaries, dark agricultural interference, and closely adjacent water boundaries while running at 48.71 images/s.</p><figure class="paper-figure"><a href="../assets/dshlrnet-results.jpg" target="_blank" rel="noopener"><img src="../assets/dshlrnet-results.jpg" alt="Qualitative comparisons between DS-HLRNet and baseline methods across three challenging SAR water detection scenarios" width="1600" height="470" loading="lazy"></a><figcaption>Figure 9 from the paper. Representative qualitative comparisons across three challenging scenarios: (a) small tributary detection; (b) anti-interference robustness against dark agricultural plots; (c) boundary delineation between a trunk river and a nearby reservoir. Columns: (1) Input; (2) Ground truth; (3) SBA-KI; (4) HRNet; (5) UNet; (6) ResUNet; (7) DeepLabV3+; (8) SegFormer; (9) LRFormer; (10) MSMDFF-Net; (11) CTCFNet; (12) DS-HLRNet.</figcaption></figure></section>
+    <section id="citation"><h2>Reference</h2><p class="citation">Feng Xue, Fengyi Li, and Pei Peng. “DS-HLRNet: Dual-Stream High- and Low-Resolution Feature Extraction Networks for Water Body Detection in SAR Imagery.” <em>Sensors</em>, vol. 26, no. 24, 2026, Art. no. 7790. DOI: <a href="https://doi.org/10.3390/s26247790" target="_blank" rel="noopener noreferrer">10.3390/s26247790</a>.</p></section>
+    <nav class="project-navigation" aria-label="Project navigation"><a href="wavemamba.html">← WaveMamba</a><a href="deaffnet.html">DEAFFNet →</a></nav>
+  </main>
+  <footer class="container site-footer">© <span data-year>2026</span> Fengyi Li · <a href="mailto:lifengyisci@163.com">lifengyisci@163.com</a></footer>
+</body>
+</html>

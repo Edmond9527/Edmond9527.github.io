@@ -8,11 +8,11 @@ Research interests: computer vision, with a focus on vision foundation models an
 
 - `index.html`: biography, publications, projects, education, honors, and contact details.
 - `index.zh.html` and `projects/*.zh.html`: Chinese versions of the same pages.
-- `projects/`: descriptions of the two publications and the reporting assistant.
+- `projects/`: descriptions of the three publications and the reporting assistant.
 - `assets/style.css`: typography, layout, and responsive styles.
 - `assets/main.js`: footer year and section-preserving language links.
 
-Personal information and research contributions are supplied by Fengyi Li. Figures are reproduced from the WaveMamba and DEAFFNet papers with captions and links to the papers.
+Personal information and research contributions are supplied by Fengyi Li. Figures are reproduced from the WaveMamba, DS-HLRNet, and DEAFFNet papers with captions and links to the papers.
 
 ## Deployment
 

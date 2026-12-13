@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DS-HLRNet，Sensors 2026。李丰毅为共同第一作者，署名第 2 位。">
+  <meta name="theme-color" content="#ffffff">
+  <title>DS-HLRNet | 李丰毅</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="site-header"><div class="container header-inner"><a class="site-name" href="../index.zh.html">李丰毅</a><nav class="site-nav" aria-label="主导航"><a href="../index.zh.html#about">关于我</a><a href="../index.zh.html#research">论文</a><a href="../index.zh.html#projects">项目</a><a class="language-switch" href="dshlrnet.html" lang="en" aria-label="切换至英文">English</a></nav></div></header>
+  <main id="main" class="container project-main">
+    <a class="back-link" href="../index.zh.html#research">← 返回主页</a>
+    <header class="project-header">
+      <h1>DS-HLRNet：面向 SAR 影像水体检测的双流高低分辨率特征提取网络</h1>
+      <div class="project-meta"><p>薛锋、<strong>李丰毅</strong>、彭沛</p><p><em>Sensors</em>, 26(24): 7790, 2026.</p><p><strong>共同第一作者，署名第 2 位。</strong></p><p class="paper-links"><a href="https://www.mdpi.com/1424-8220/26/24/7790" target="_blank" rel="noopener noreferrer">[论文]</a></p></div>
+    </header>
+    <section id="overview"><h2>研究概述</h2><p>DS-HLRNet 针对复杂背景干扰、相干斑噪声及细长河道形态下的 SAR 影像水体提取难题，构建了混合双流编码器架构：低分辨率分支基于 ResNet50 捕获高层语义上下文，高分辨率分支借鉴 HRNet 多分支结构保留空间细节，并结合跨分辨率融合与多方向空间细化完成精确分割。</p></section>
+    <section id="method"><h2>方法</h2><ul><li><strong>高分辨率特征融合模块（HFFM）：</strong>在高分辨率流的多个尺度分支间进行逐像素自适应加权，兼顾细节纹理与上下文信息。</li><li><strong>互交叉注意力特征融合模块（MCAFFM）：</strong>通过双向对称多头交叉注意力实现高低分辨率分支的信息交互，以全局语义引导细节恢复，同时利用空间结构修正粗粒度特征。</li><li><strong>多方向空间细化模块（MSRM）：</strong>在解码端沿水平、垂直及 ±45° 对角四个方向引入条带卷积与空洞卷积，提升水体边界定位精度与细长河道连通性。</li></ul><figure class="paper-figure"><a href="../assets/dshlrnet-architecture.jpg" target="_blank" rel="noopener"><img src="../assets/dshlrnet-architecture.jpg" alt="DS-HLRNet 整体框架，包含高低分辨率双流编码器及 HFFM、MCAFFM 和 MSRM 模块" width="1600" height="621"></a><figcaption>原论文图 1：DS-HLRNet 整体结构，展示双流高低分辨率编码器以及 HFFM、MCAFFM 与 MSRM 模块。点击图片可查看原图。</figcaption></figure></section>
+    <section id="contribution"><h2>个人贡献</h2><p>我为论文<strong>共同第一作者</strong>（署名第 2 位），主要参与<strong>研究构思、方法设计、代码实现、数据整理、实验验证与分析、结果可视化以及初稿撰写</strong>。</p></section>
+    <section id="results"><h2>可视化结果</h2><p>在 L 波段 ALOS PALSAR（mIoU 93.61%，F1 94.23%）与 C 波段 Sen1-SAR（mIoU 84.64%，F1 90.91%）数据集上的实验表明，模型在细窄支流提取、暗色农田抗干扰及邻近水体边界分离等复杂场景中表现优异，同时推理速度达到 48.71 张/秒。</p><figure class="paper-figure"><a href="../assets/dshlrnet-results.jpg" target="_blank" rel="noopener"><img src="../assets/dshlrnet-results.jpg" alt="DS-HLRNet 与对比方法在三类典型复杂 SAR 水体检测场景下的可视化对比" width="1600" height="470" loading="lazy"></a><figcaption>原论文图 9：三类典型复杂场景的定性对比：(a) 细窄支流提取；(b) 暗色农田干扰抑制；(c) 干流与邻近独立水库边界分离。各列依次为：(1) 输入影像；(2) 真实标注；(3) SBA-KI；(4) HRNet；(5) UNet；(6) ResUNet；(7) DeepLabV3+；(8) SegFormer；(9) LRFormer；(10) MSMDFF-Net；(11) CTCFNet；(12) DS-HLRNet。</figcaption></figure></section>
+    <section id="citation"><h2>参考文献</h2><p class="citation">Feng Xue, Fengyi Li, and Pei Peng. “DS-HLRNet: Dual-Stream High- and Low-Resolution Feature Extraction Networks for Water Body Detection in SAR Imagery.” <em>Sensors</em>, vol. 26, no. 24, 2026, Art. no. 7790. DOI: <a href="https://doi.org/10.3390/s26247790" target="_blank" rel="noopener noreferrer">10.3390/s26247790</a>.</p></section>
+    <nav class="project-navigation" aria-label="项目导航"><a href="wavemamba.zh.html">← WaveMamba</a><a href="deaffnet.zh.html">DEAFFNet →</a></nav>
+  </main>
+  <footer class="container site-footer">© <span data-year>2026</span> 李丰毅 · <a href="mailto:lifengyisci@163.com">lifengyisci@163.com</a></footer>
+</body>
+</html>
